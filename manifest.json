@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "viajes",
+      "revision": 1,
+      "sha256": "99db139c11c02f5bb07a7d0224f88a0d2562d71337a47a83dcc3f9d22195ac0c"
+    }
+  ]
+}
