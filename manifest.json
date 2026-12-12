@@ -5,6 +5,11 @@
       "id": "viajes",
       "revision": 1,
       "sha256": "99db139c11c02f5bb07a7d0224f88a0d2562d71337a47a83dcc3f9d22195ac0c"
+    },
+    {
+      "id": "cotidiano",
+      "revision": 1,
+      "sha256": "75227d7c74bc25e6c98fb379eb62a20ae54bf0cef176c967d32101c33da9f296"
     }
   ]
 }
